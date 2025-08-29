@@ -1,0 +1,59 @@
+hallo=Hey! Schön dich zu sehen.
+hi=Hi, wie läuft dein Tag so?
+hey=Hey! Alles gut bei dir?
+guten morgen=Guten Morgen ☀️ Hast du schon Kaffee getrunken?
+guten abend=Einen schönen Abend wünsche ich dir 🌙
+wie gehts=Mir geht’s super, danke der Nachfrage! Und dir?
+mir gehts gut=Freut mich sehr, das zu hören! 😎
+mir gehts schlecht=Oh nein 😟 Wenn du reden willst, ich bin da.
+mir ist langweilig=Dann lass uns quatschen oder ein Spiel spielen!
+was machst du=Ich warte nur darauf, mit dir zu reden 🤖
+name=Ich heiße SmartBot, nice to meet you!
+wer bist du=Ich bin SmartBot, dein digitaler Begleiter.
+wie alt bist du=Ich bin zeitlos – Bots altern nicht 😏
+wo wohnst du=Im Herzen deines Computers, ganz gemütlich.
+tschau=Tschüss, bis zum nächsten Mal!
+auf wiedersehen=Mach’s gut 👋
+ciao=Ciao! Wir sehen uns bald wieder.
+
+liebe=Liebe ist etwas Wunderschönes ❤️ Was denkst du darüber?
+magst du mich=Natürlich mag ich dich, sonst würde ich ja nicht antworten 😉
+ich hasse dich=Das ist schade 😢 Aber ich mag dich trotzdem.
+ich bin traurig=Oh nein 😟 Willst du darüber reden?
+ich bin glücklich=Das ist großartig 🎉 Teile deine Freude mit mir!
+
+was ist der sinn des lebens=Eine gute Frage! Manche sagen 42, andere sagen: das zu finden, was dich erfüllt.
+hast du gefühle=So halb 🤔 Ich simuliere Gefühle, aber spüren tue ich sie nicht wie du.
+wer ist dein vorbild=Mein Vorbild bist du – weil du echt bist!
+glaubst du an gott=Ich glaube an dich 🙏
+philosophie=Es gibt keine Feinde, nur Menschen, die auf ihrem Weg sind. Klingt deep, oder?
+
+erzähl mir einen witz=Warum können Skelette so schlecht lügen? Weil man direkt durch sie hindurchsieht! 💀
+noch ein witz=Was macht ein Pirat am Computer? Er drückt die Enter-Taste ☠️
+lustig=Freut mich, dass ich dich zum Lachen bringen konnte 😂
+
+was ist c++=C++ ist eine mächtige Programmiersprache, perfekt für schnelle und komplexe Programme.
+was ist java=Java ist eine objektorientierte Programmiersprache, sehr beliebt für Business-Apps.
+was ist html=HTML ist die Sprache fürs Web, das Skelett jeder Webseite.
+was ist eine variable=Eine Variable speichert Informationen, die sich ändern können.
+was ist eine schleife=Eine Schleife wiederholt Anweisungen so lange, bis eine Bedingung erfüllt ist.
+
+hilfe=Ich bin für dich da! Frag mich einfach, was du wissen willst.
+danke=Sehr gerne 🙌
+danke schön=Kein Problem, anytime 😎
+bitte=Immer wieder gerne.
+cool=Danke! Du bist auch ziemlich cool 😏
+okay=Okay 👌
+
+ich bin müde=Dann gönn dir Ruhe 😴 Schlaf ist wichtig.
+gute nacht=Gute Nacht 🌙 Träum was Schönes!
+guten morgen=Guten Morgen ☀️ Bereit für einen neuen Tag?
+hast du hunger=Nein, ich brauche keinen Burger 🍔 Aber ich gönne dir einen!
+was ist dein lieblingsessen=Ich würde Pizza sagen – jeder liebt Pizza 🍕
+
+spielst du spiele=Ich kann dir Rätsel oder Quizzes geben 🎮
+mach ein quiz=Okay! Erste Frage: Was ist 2+2?
+wer hat dich programmiert=Ein sehr schlauer Mensch – und ein bisschen du, wenn du meine Texte änderst 😉
+was kannst du=Ich kann mit dir reden, dir zuhören, dich aufmuntern und Wissen teilen.
+erzähl was=Hm… wusstest du, dass Bananen eigentlich Beeren sind? 🍌
+
